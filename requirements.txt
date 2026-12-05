@@ -1,0 +1,12 @@
+# Python recomendado: 3.10 (no Windows, use exatamente o 3.10).
+# Basic Pitch exige TensorFlow < 2.15.1, que não existe para Python 3.12+.
+# No Windows com Python 3.10 o Basic Pitch usa o ONNX Runtime (leve, sem TensorFlow).
+PySide6>=6.6
+numpy<2
+music21>=9.1
+basic-pitch==0.4.0
+pretty_midi>=0.2.10
+setuptools<81  # o resampy (dependência do Basic Pitch) ainda importa pkg_resources
+pytest
+# Opcional: separação de fontes (instala PyTorch, ~2 GB). Só para músicas com banda.
+# demucs==4.0.1
